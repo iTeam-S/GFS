@@ -48,3 +48,5 @@ app.*.map.json
 #Config perso
 google-services.json
 /android/app/src/main/res/values/strings.xml
+config.bat
+node_modules
